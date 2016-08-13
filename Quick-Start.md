@@ -4,27 +4,34 @@
 
 ## install
 * git
-* rvm
 * brew
+* gpg
+* rvm
 * mariadb
 
 ### 0 install git
 
 https://git-scm.com/downloads
 
-### 1 install rvm
+### 1 install brew
+
+http://brew.sh/index_zh-cn.html
+
+    /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+
+### 2 install gpg
+
+https://www.gnupg.org/
+    
+    brew install gpg2
+
+### 3 install rvm
 
 https://rvm.io/
 
     gpg --keyserver hkp://keys.gnupg.net --recv-keys 409B6B1796C275462A1703113804BB82D39DC0E3
     
     \curl -sSL https://get.rvm.io | bash -s stable
-
-### 2 install brew
-
-http://brew.sh/index_zh-cn.html
-
-    /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 
 ### 3 install mariadb
 
