@@ -31,7 +31,7 @@ https://rvm.io/
 
     gpg --keyserver hkp://keys.gnupg.net --recv-keys 409B6B1796C275462A1703113804BB82D39DC0E3
     
-    \curl -sSL https://get.rvm.io | bash -s stable
+    \curl -sSL https://get.rvm.io | bash
 
 ### 3 install mariadb
 
@@ -65,6 +65,7 @@ https://ruby-china.org/wiki/install_ruby_guide
 
     cp config/database.yml.default config/database.yml
 
+    cp config/secrets.yml.default config/secrets.yml
     
 依赖安装
 
