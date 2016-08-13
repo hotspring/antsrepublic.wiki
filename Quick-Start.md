@@ -63,7 +63,7 @@ https://ruby-china.org/wiki/install_ruby_guide
 
 设置数据库 database.yml
 
-    cp config/db/database.yml.dufault config/db/database.yml
+    cp config/database.yml.default config/database.yml
 
     
 依赖安装
