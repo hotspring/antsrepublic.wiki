@@ -23,7 +23,7 @@ http://brew.sh/index_zh-cn.html
 
 https://www.gnupg.org/
     
-    brew install gpg2
+    brew install gpg
 
 ### 3 install rvm
 
